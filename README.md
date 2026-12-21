@@ -2,7 +2,9 @@
 
 Desain rumah tinggal satu lantai di kavling 10 x 14 m: gambar kerja (DED) dari AutoCAD, laporan perancangan, dan 12 ilustrasi suasana. Semua data proyek adalah data dummy, jadi rumah ini contoh rumah impian, bukan proyek nyata.
 
-Disusun oleh **Bagaskara Amukti Palapa** (NIM 261420008).
+Disusun oleh **Bagaskara Amukti Palapa** (NIM 261420008), [mooncrust.my.id](https://mooncrust.my.id).
+
+Website proyek: [dedvila.mooncrust.my.id](https://dedvila.mooncrust.my.id) (alamat cadangan: [ded-vila-modern-tropis.vercel.app](https://ded-vila-modern-tropis.vercel.app)). Artikel perancangannya ada di [halaman artikel](https://dedvila.mooncrust.my.id/artikel.html).
 
 ![Tampak depan](ilustrasi/01-tampak-depan-siang.jpeg)
 
@@ -17,6 +19,7 @@ Laporan lengkapnya ada di [laporan/Dokumen-Desain-Vila-Modern-Tropis.pdf](lapora
 | `ilustrasi/` | 12 ilustrasi suasana eksterior dan interior |
 | `autocad/` | Berkas gambar asli `DED-Vila-Modern-Tropis.dwg`, skrip Python yang menggambar tiap tahap, dan screenshot progres |
 | `arsip/` | Laporan pengujian awal koneksi AutoCAD |
+| `website/` | Halaman web proyek dan artikel, dipasang di Vercel dari folder ini (`npx vercel deploy --prod`) |
 
 ## Data proyek
 
