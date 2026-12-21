@@ -1,0 +1,6 @@
+# dedvila.mooncrust.my.id: desain rumah tropis 1 lantai karya Bagaskara Amukti Palapa
+# Profil pembuatnya: https://mooncrust.my.id/bagaskara
+User-agent: *
+Allow: /
+
+Sitemap: https://dedvila.mooncrust.my.id/sitemap.xml
