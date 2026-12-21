@@ -1,0 +1,102 @@
+PROMPT RENDER VILA MODERN TROPIS MINIMALIS 1 LANTAI (KAVLING 10 x 14 m)
+Sesuai gambar DED di AutoCAD. Tempel satu prompt per generate di Gemini.
+Kalau hasilnya melenceng, ulangi dengan menempel "DESKRIPSI DASAR" di depan prompt adegan.
+
+====================================================================
+DESKRIPSI DASAR (tempel di depan setiap prompt kalau perlu konsistensi)
+====================================================================
+A single-storey modern tropical minimalist villa on a 10 m wide x 14 m deep plot in Indonesia.
+Flat reinforced-concrete roof with a thin floating white fascia (top of slab +3.90 m) and a crisp
+parapet up to +4.50 m with one horizontal reveal groove. A thin cantilevered concrete canopy at
++3.10 m projects 2.8 m over the carport and the entrance terrace, with no front columns.
+Facade materials: smooth off-white render, a full-height accent wall of stacked natural grey
+andesite stone, dense vertical ironwood (ulin) slats spaced 15 cm in front of the kitchen window,
+a tall solid dark-brown wooden pivot front door (1.2 x 2.6 m) with a long vertical bar handle,
+and a 2.4 x 2.4 m aluminium curtain-glass window with one vertical mullion, black thin frames.
+Floor level is raised 25 cm above the street. Warm, calm, resort-like mood.
+
+====================================================================
+1. TAMPAK DEPAN, SIANG (eye level)
+====================================================================
+Photorealistic architectural photograph, eye level from the street, straight-on front elevation
+of the villa described above. Left: open carport with brushed-concrete floor and grooved joints,
+a white compact SUV parked under the cantilever canopy, ironwood slats screening the kitchen
+window behind it. Centre: small entrance terrace with grey stone floor tiles, 80 x 40 cm stepping
+stones crossing a pebble garden to the solid wooden pivot door, two small wall lamps beside the
+door. Right: reflective koi pond with dark water and orange koi, frangipani tree and a slim palm,
+lush tropical shrubs, the large glass window reflecting the sky. Soft morning sunlight, clear blue
+sky with light clouds, 35 mm lens, sharp details, natural colours, no people, no text, no watermark.
+
+====================================================================
+2. TAMPAK DEPAN, SENJA (blue hour)
+====================================================================
+Same villa and same camera position as a front elevation, at blue hour just after sunset.
+Warm 2700K interior light glowing through the curtain-glass window, warm wall-wash lights grazing
+the stacked stone wall, small uplights under the frangipani and palm, soft LED strip under the
+cantilever canopy, koi pond reflecting the lights. Deep blue sky, calm and luxurious resort mood,
+photorealistic, high dynamic range, no people, no text, no watermark.
+
+====================================================================
+3. VIEW POOLSIDE / BELAKANG
+====================================================================
+Photorealistic view of the private back garden of the villa. A 2.5 x 5 m rectangular plunge pool
+with overflow edge on all sides: water level flush with a slotted stainless gutter grill, inner
+finish of small turquoise glass mosaic, pale andesite coping, three-step stainless ladder at one
+end, three underwater lights. Around it a warm ironwood timber deck with 20 cm boards, two slim
+teak sun loungers, an outdoor shower with a matte black rain head on a black steel post, and a
+narrow planter of tall Japanese bamboo along the boundary wall. Behind the pool, a 3 m wide
+three-panel sliding glass door fully open to the living room, and a white wing of bedrooms with a
+small louvred bathroom window. Late afternoon golden light, soft shadows, photorealistic, no
+people, no text, no watermark.
+
+====================================================================
+4. AERIAL / BIRD'S-EYE
+====================================================================
+Photorealistic aerial view at 45 degrees of the same single-storey villa on a 10 x 14 m plot,
+L-shaped building with a flat concrete roof deck: light grey roof screed sloping to four roof
+drains, white parapet all around, a 1.8 x 1.4 m glass skylight above the corridor, a small
+service area with an outdoor AC unit and a solar water heater on the roof. Front: carport,
+cantilever canopy, koi pond garden. Back right corner: the turquoise plunge pool inside a timber
+deck, a bamboo strip along the side wall. Neighbouring houses only hinted, tropical trees,
+midday sun, no text, no watermark.
+
+====================================================================
+5. INTERIOR OPEN-PLAN LIVING & DRY KITCHEN
+====================================================================
+Photorealistic interior of an open-plan living, dining and dry kitchen, ceiling height 3.6 m with
+a white gypsum ceiling and recessed downlights. Left: L-shaped kitchen in warm oak veneer with a
+light terrazzo worktop, built-in induction hob, double-bowl sink, a 1.8 x 0.7 m kitchen island with
+three round wooden bar stools; daylight filtered through vertical ironwood slats outside the
+window. Middle: dining table for six under a sculptural pendant chandelier. Right: low beige
+L-shaped sofa, oak coffee table, long low TV credenza in front of the big curtain-glass window
+facing the koi pond. Back wall: three-panel sliding glass door opening to the pool deck. Large
+light-grey porcelain floor tiles, indoor plants, calm natural daylight, no people, no text.
+
+====================================================================
+6. MASTER BATHROOM (KM 1)
+====================================================================
+Photorealistic small luxury ensuite bathroom, about 2.2 x 1.9 m, ceiling 3.2 m. Freestanding
+white oval bathtub against a wall of warm grey natural stone, frameless glass walk-in shower with
+a matte black rain shower and a linear floor drain, floating oak vanity with two white vessel
+basins and a long mirror with soft backlight, wall-hung toilet, 60 x 60 cm matte light-grey floor
+tiles, a small high louvred window letting in soft daylight, a pot of monstera. Spa-like, calm,
+no text, no watermark.
+
+====================================================================
+7. DENAH 3D (axonometric cut-away)
+====================================================================
+Clean 3D axonometric cut-away floor plan of the villa, roof removed, walls cut at 1.2 m, white
+walls on a light background, realistic materials on the floors. Layout on a 10 x 14 m plot: front
+strip with carport (left), entrance terrace and koi pond garden (right); middle zone with dry
+kitchen and island (left) and open living-dining (right); back zone with guest bedroom with queen
+bed, a corridor under a skylight, a small bathroom, a walk-in closet and a master bedroom with king
+bed and ensuite bathroom (left), and the timber pool deck with the 2.5 x 5 m plunge pool and
+bamboo strip (right). Soft studio lighting, architectural presentation style, no text labels.
+
+====================================================================
+TIPS
+====================================================================
+- Kalau Gemini menambah lantai 2 atau atap miring, tambahkan: "single storey only, completely
+  flat roof, no pitched roof".
+- Kalau muncul tulisan aneh di gambar: "no text, no letters, no signage".
+- Untuk rasio Instagram: tambahkan "aspect ratio 4:5". Untuk presentasi: "aspect ratio 16:9".
