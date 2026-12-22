@@ -20,6 +20,19 @@ Laporan lengkapnya ada di [laporan/Dokumen-Desain-Vila-Modern-Tropis.pdf](lapora
 | `autocad/` | Berkas gambar asli `DED-Vila-Modern-Tropis.dwg`, skrip Python yang menggambar tiap tahap, dan screenshot progres |
 | `arsip/` | Laporan pengujian awal koneksi AutoCAD |
 | `website/` | Halaman web proyek dan artikel, dipasang di Vercel dari folder ini (`npx vercel deploy --prod`) |
+| `publikasi/` | Dokumentasi publikasi online (Word), salinan artikel untuk blog, dan screenshot tiap platform |
+
+## Publikasi
+
+Artikel perancangan rumah ini juga terbit di:
+
+- Medium: [Merancang Rumah Tropis 1 Lantai di Kavling 10 x 14 m](https://medium.com/@karabagas580/merancang-rumah-tropis-1-lantai-di-kavling-10-x-14-m-0ca97d65fed5)
+- Blogger: [bagaskaraamuktipalapa.blogspot.com](https://bagaskaraamuktipalapa.blogspot.com/2026/12/merancang-rumah-tropis-1-lantai-di.html)
+- WordPress.com: [bagaskaraamuktipalapa.wordpress.com](https://bagaskaraamuktipalapa.wordpress.com/2026/12/21/merancang-rumah-tropis-1-lantai-di-kavling-10-x-14-m/)
+- Telegraph: [telegra.ph](https://telegra.ph/Merancang-Rumah-Tropis-1-Lantai-di-Kavling-10-x-14-m-12-21)
+- Rentry: [rentry.co/bagaskara-ded-vila](https://rentry.co/bagaskara-ded-vila)
+
+Nama penulis di setiap artikel menaut ke profil [mooncrust.my.id/bagaskara](https://mooncrust.my.id/bagaskara). Website proyek, blog Blogger, dan situs WordPress sudah didaftarkan di Google Search Console, dan sitemap-nya sudah dikirim. Rinciannya, termasuk screenshot tiap platform, ada di [publikasi/Dokumentasi-Publikasi-Online.docx](publikasi/Dokumentasi-Publikasi-Online.docx).
 
 ## Data proyek
 
