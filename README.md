@@ -79,5 +79,6 @@ Jenis tanaman, mobil, perabot, dan isi ruangan di ilustrasi hanya contoh. Kalau 
 
 - Sebelum dipakai untuk membangun, ukuran struktur, tulangan, dan instalasi plumbing serta listrik harus dihitung ulang dan disahkan tenaga ahli bersertifikat.
 - Ukuran ditulis dalam milimeter, sedangkan elevasi ditulis dalam meter terhadap lantai dalam ±0,00.
+- Kit tampilan di `website/assets/` berasal dari [Taste Skill](https://github.com/Leonxlnx/taste-skill) karya Leonxlnx, berlisensi MIT. Teks lisensinya ada di `website/assets/LICENSE-taste-skill.txt`.
 
 © 2026 Bagaskara Amukti Palapa (261420008)
